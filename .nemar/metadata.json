@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "MEG Kyushu (Motomura et al., 2024)",
+  "description": "This dataset contains raw simultaneous MEG, EEG and EOG recordings acquired during NREM sleep awakenings in a single healthy male participant. It comprises 31 recordings of up to 60 seconds, collected across two days during N1/N2 sleep after an afternoon nap. The data come from the DREAM database collection and are stored in EDF format.",
+  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (magnetometers and gradiometers), together with 3 EEG channels (Fz, Cz, Pz) and 2 EOG channels, all sampled at 1000 Hz. Participants napped in the evening and were awakened from NREM sleep, followed by a brief interview. Recordings were stored as EDF.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yuki Motomura": {},
     "Hiroshige Takeichi": {},
@@ -12,6 +17,33 @@
     "Hiroshi Shigeto": {},
     "Chihiro Hiramatsu": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+    },
+    {
+      "term": "NREM sleep"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "awakenings"
+    },
+    {
+      "term": "dreaming"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.27116590.v1",
@@ -29,48 +61,19 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "MEG Kyushu (Motomura et al., 2024)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "2.05 GB (32 files)"
   ],
   "formats": [
     ".fif",
+    ".html",
     ".json",
     ".tsv"
-  ],
-  "description": "This dataset contains raw simultaneous magnetoencephalography (306-channel Elekta Neuromag), scalp EEG (Fz, Cz, Pz) and EOG recordings acquired during non-REM (N1/N2) sleep awakenings. It comprises 31 recordings, each up to 60 seconds, from a single healthy male participant across two days. It is part of the DREAM database of sleep and dream experience research.",
-  "methods_description": "MEG (306 channels: magnetometers and gradiometers), 3 EEG channels (Fz, Cz, Pz) and 2 EOG channels were recorded at 1000 Hz and stored as EDF. Participants took an afternoon nap (~7 pm) and were awakened from NREM sleep, followed by a ~3 minute interview. Channel locations were extracted from original FIFF files after Maxfilter v2.2.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "EOG"
-    },
-    {
-      "term": "NREM sleep"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "dreaming"
-    },
-    {
-      "term": "awakenings"
-    }
   ],
   "source_hash": "4430facfb97bae2bbedc0d7f90fb18c746e3263293d6bcb79dc39ebb4c553651"
 }
