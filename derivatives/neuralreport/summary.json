@@ -1,4 +1,12 @@
 {
-  "Name": "MEG Kyushu (Motomura et al., 2024)",
-  "status": "ok"
+  "dataset_id": "nm001757",
+  "Name": "MEG Kyushu",
+  "recordings": 31,
+  "subjects": 1,
+  "modalities": [
+    "meg"
+  ],
+  "validation_errors": 0,
+  "screen_status": "clean incomplete=false",
+  "generated_on": "2026-12-15"
 }

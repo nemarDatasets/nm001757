@@ -1,5 +1,8 @@
 # MEG Kyushu (Motomura et al., 2024)
 
+- Title (repository metadata): MEG Kyushu
+- Source: Figshare DOI 10.6084/m9.figshare.27116590.v1
+
 MEG Kyushu (DREAM Set ID 20) - raw MEG+EEG+EOG NREM awakenings, 1 subject 31 recordings.
 
 Source: Figshare 10.6084/m9.figshare.27116590.v1 v1 https://figshare.com/articles/dataset/MEG_Kyushu/27116590/1 verbatim title MEG Kyushu
