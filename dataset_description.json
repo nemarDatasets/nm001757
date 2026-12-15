@@ -1,0 +1,33 @@
+{
+  "Name": "MEG Kyushu (Motomura et al., 2024)",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Yuki Motomura",
+    "Hiroshige Takeichi",
+    "Mochine Ishii",
+    "Takashi Tsutsumi",
+    "Yuri Kawabata",
+    "Naoko Takahashi",
+    "Shota Hosogai",
+    "Hiroshi Shigeto",
+    "Chihiro Hiramatsu"
+  ],
+  "License": "CC-BY-4.0",
+  "Acknowledgements": "DREAM database; Kyushu University",
+  "HowToAcknowledge": "Please cite 10.6084/m9.figshare.27116590.v1 and Motomura et al. 2024",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.27116590.v1"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.27116590.v1",
+      "URL": "https://figshare.com/articles/dataset/MEG_Kyushu/27116590/1",
+      "Version": "v1"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Review Committee of the Faculty of Design, Kyushu University (approval no. 598-1), and written informed consent was obtained from all participants."
+  ],
+  "Version": "1.0.0"
+}

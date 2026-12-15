@@ -1,0 +1,32 @@
+{
+  "TaskName": "nrem",
+  "SamplingFrequency": 1000,
+  "PowerLineFrequency": 50,
+  "MEGChannelCount": 306,
+  "EEGChannelCount": 3,
+  "EOGChannelCount": 2,
+  "MEGCoordinateSystem": "ElektaNeuromag",
+  "MEGCoordinateUnits": "m",
+  "EEGPlacementScheme": "10-20",
+  "Manufacturer": "Elekta",
+  "ManufacturersModelName": "Neuromag TRIUX",
+  "DeviceSerialNumber": "n/a",
+  "SoftwareVersions": "Maxfilter 2.2",
+  "SoftwareFilters": {
+    "Maxfilter": {
+      "Version": "2.2"
+    }
+  },
+  "DewarPosition": "upright",
+  "DigitizedLandmarks": false,
+  "DigitizedHeadPoints": false,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [
+    293,
+    307,
+    314,
+    321
+  ],
+  "EEGReference": "left earlobe",
+  "EEGGround": "forehead"
+}

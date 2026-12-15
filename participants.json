@@ -1,0 +1,18 @@
+{
+  "age": {
+    "Description": "Age years",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex",
+    "Levels": {
+      "M": "Male"
+    }
+  },
+  "species": {
+    "Description": "Species"
+  },
+  "group": {
+    "Description": "Group"
+  }
+}
