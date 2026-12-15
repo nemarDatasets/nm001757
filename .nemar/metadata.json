@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG Kyushu (Motomura et al., 2024)",
-  "description": "This dataset contains raw simultaneous MEG, EEG and EOG recordings acquired during NREM sleep awakenings in a single healthy male participant. It comprises 31 recordings of up to 60 seconds, collected across two days during N1/N2 sleep after an afternoon nap. The data come from the DREAM database collection and are stored in EDF format.",
-  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (magnetometers and gradiometers), together with 3 EEG channels (Fz, Cz, Pz) and 2 EOG channels, all sampled at 1000 Hz. Participants napped in the evening and were awakened from NREM sleep, followed by a brief interview. Recordings were stored as EDF.",
+  "description": "Raw simultaneous MEG, EEG and EOG recordings from a single healthy adult participant during non-REM (N1/N2) sleep awakenings, from the DREAM database. The dataset contains 31 recordings of about 60 seconds each, collected over two days following an afternoon nap. It supports research on sleep-related brain activity and dream experience.",
+  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (magnetometers and gradiometers), together with 3 EEG channels (Fz, Cz, Pz) and 2 EOG channels, sampled at 1000 Hz and stored as EDF. Recordings were made during NREM sleep after an evening nap, followed by a brief interview after each awakening. Channel locations were extracted from the original FIFF files after Maxfilter processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,9 +25,7 @@
       "term": "EEG"
     },
     {
-      "term": "Electrooculography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+      "term": "EOG"
     },
     {
       "term": "NREM sleep"
@@ -38,10 +36,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "awakenings"
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
-      "term": "dreaming"
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     }
   ],
   "related_identifiers": [
@@ -73,7 +75,8 @@
     ".fif",
     ".html",
     ".json",
+    ".md",
     ".tsv"
   ],
-  "source_hash": "4430facfb97bae2bbedc0d7f90fb18c746e3263293d6bcb79dc39ebb4c553651"
+  "source_hash": "fc23d5744c59a58c9ae48dd83207c468f0ea79211115508e1301dfb58dba64b8"
 }
