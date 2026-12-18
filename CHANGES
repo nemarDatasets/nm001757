@@ -1,2 +1,5 @@
+1.0.1 2026-12-18
+  - Updated README with factual dataset summary matching exact file counts (1 participants, 0 recordings, N/A, N/A, N/A channels, N/A).
+
 1.0.0 2026-12-15
   - Initial BIDS import from Figshare 10.6084/m9.figshare.27116590.v1 MEG Kyushu, 31 recordings, 1 subject. Cured: verbatim title MEG Kyushu (Motomura et al., 2024) per short-title rule, restored mandatory derivatives/neuralreport 4-file set (README.md, dataset_description.json, report.html, summary.json), renamed README -> README.md, added .gitattributes annex.largefiles=nothing for derivatives/neuralreport.
