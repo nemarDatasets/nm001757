@@ -20,7 +20,7 @@ This BIDS dataset (`nm001757`) contains N/A recordings converted to BIDS format.
 
 ## Organization
 
-Data are organized in standard BIDS layout with per-subject directories (`sub-*`), modality subdirectories (`n/a`), `participants.tsv`, `dataset_description.json`, and `CHANGES`.
+Data are organized in standard BIDS layout with per-subject directories (`sub-*`), modality subdirectories (`31 MEG FIF recordings in two sessions at 1000 Hz`), `participants.tsv`, `dataset_description.json`, and `CHANGES`.
 
 ## Protocol
 
