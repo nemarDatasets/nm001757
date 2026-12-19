@@ -1,3 +1,6 @@
+1.0.3 2026-12-19
+  - Updated README to report 31 MEG FIF recordings from 1 participant and nap/awakening protocol.
+
 1.0.2 2026-12-19
   - Verified README matches exact BIDS file counts.
 

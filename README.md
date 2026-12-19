@@ -11,9 +11,9 @@ This BIDS dataset (`nm001757`) contains N/A recordings converted to BIDS format.
 
 - **Participants**: 1 (`sub-*` directories)
 - **Sessions**: 2
-- **Recordings**: 0
-- **Modalities / Data Types**: N/A
-- **File Formats**: N/A
+- **Recordings**: 31
+- **Modalities / Data Types**: MEG
+- **File Formats**: FIF (Elekta/Neuromag)
 - **Tasks**: N/A
 - **Channel Counts**: N/A
 - **Sampling Rates**: N/A
@@ -21,3 +21,7 @@ This BIDS dataset (`nm001757`) contains N/A recordings converted to BIDS format.
 ## Organization
 
 Data are organized in standard BIDS layout with per-subject directories (`sub-*`), modality subdirectories (`n/a`), `participants.tsv`, `dataset_description.json`, and `CHANGES`.
+
+## Protocol
+
+Single-participant (`sub-01`) MEG nap and awakening protocol with 31 FIF recordings.
