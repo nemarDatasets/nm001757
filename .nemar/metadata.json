@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG Kyushu (Motomura et al., 2024)",
-  "description": "MEG Kyushu is a magnetoencephalography (MEG) dataset from Kyushu University, collected by Motomura and colleagues and distributed in BIDS format via the DREAM database. The BIDS conversion contains one participant with two sessions. The original deposit is available on figshare.",
-  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (magnetometers and gradiometers), together with 3 EEG channels (Fz, Cz, Pz) and 2 EOG channels, sampled at 1000 Hz and stored as EDF. Recordings were made during NREM sleep after an evening nap, followed by a brief interview after each awakening. Channel locations were extracted from the original FIFF files after Maxfilter processing.",
+  "description": "This dataset contains magnetoencephalography (MEG) recordings from a single participant collected at Kyushu University during a nap and awakening protocol. It comprises 31 FIF (Elekta/Neuromag) recordings across two sessions, organized in BIDS format. The data are derived from the MEG Kyushu deposit on figshare and are part of the DREAM database.",
+  "methods_description": "Single-participant MEG recordings acquired with an Elekta/Neuromag system during a nap and awakening protocol, stored as 31 FIF files across two sessions. Written informed consent was obtained and the study was approved by the Ethics Review Committee of the Faculty of Design, Kyushu University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "BIDS"
+      "term": "sleep"
+    },
+    {
+      "term": "nap"
+    },
+    {
+      "term": "awakening"
     }
   ],
   "related_identifiers": [
@@ -63,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c1c18757a3a4642846f268ab64b32d2d7ad8a6619a63134873bac91454019286"
+  "source_hash": "d5bcedd9f97c7bd39454a7c926e7f2af608ea5a6265de240c388c4859a80972a"
 }
