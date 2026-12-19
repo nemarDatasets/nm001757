@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG Kyushu (Motomura et al., 2024)",
-  "description": "This dataset contains magnetoencephalography (MEG) recordings from a single participant collected at Kyushu University during a nap and awakening protocol. It comprises 31 FIF (Elekta/Neuromag) recordings across two sessions, organized in BIDS format. The data are derived from the MEG Kyushu deposit on figshare and are part of the DREAM database.",
-  "methods_description": "Single-participant MEG recordings acquired with an Elekta/Neuromag system during a nap and awakening protocol, stored as 31 FIF files across two sessions. Written informed consent was obtained and the study was approved by the Ethics Review Committee of the Faculty of Design, Kyushu University.",
+  "description": "A single-participant magnetoencephalography (MEG) dataset recorded at Kyushu University during a nap and awakening protocol. It comprises 31 preprocessed FIF recordings across two sessions, converted to BIDS format as a derivative of the original figshare deposit.",
+  "methods_description": "Single-participant MEG recordings acquired in an Elekta/Neuromag system during a nap and awakening protocol, with 31 recordings across 2 sessions, stored as preprocessed FIF files.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Yuki Motomura": {},
     "Hiroshige Takeichi": {},
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d5bcedd9f97c7bd39454a7c926e7f2af608ea5a6265de240c388c4859a80972a"
+  "source_hash": "9fd519de3a22c5018368d4b1f53a23b51626726bf9be6b48234032f57676b967"
 }
