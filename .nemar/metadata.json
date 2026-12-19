@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG Kyushu (Motomura et al., 2024)",
-  "description": "MEG Kyushu is a magnetoencephalography (MEG) dataset from Kyushu University, collected by Motomura and colleagues and converted to BIDS format. The BIDS version contains one participant with two sessions and is derived from a figshare deposit. It is distributed under a CC-BY-4.0 license and is part of the DREAM database.",
+  "description": "MEG Kyushu is a magnetoencephalography (MEG) dataset from Kyushu University, collected by Motomura and colleagues and distributed in BIDS format via the DREAM database. The BIDS conversion contains one participant with two sessions. The original deposit is available on figshare.",
   "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (magnetometers and gradiometers), together with 3 EEG channels (Fz, Cz, Pz) and 2 EOG channels, sampled at 1000 Hz and stored as EDF. Recordings were made during NREM sleep after an evening nap, followed by a brief interview after each awakening. Channel locations were extracted from the original FIFF files after Maxfilter processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -28,9 +28,6 @@
     },
     {
       "term": "BIDS"
-    },
-    {
-      "term": "Kyushu University"
     }
   ],
   "related_identifiers": [
@@ -66,5 +63,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "363d5001fb05741834772b5ddbfbc8635481421e78e9dd04d68f819dfa631998"
+  "source_hash": "c1c18757a3a4642846f268ab64b32d2d7ad8a6619a63134873bac91454019286"
 }
