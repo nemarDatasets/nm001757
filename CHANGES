@@ -1,3 +1,6 @@
+1.0.2 2026-12-19
+  - Verified README matches exact BIDS file counts.
+
 1.0.1 2026-12-18
   - Updated README with factual dataset summary matching exact file counts (1 participants, 0 recordings, N/A, N/A, N/A channels, N/A).
 
