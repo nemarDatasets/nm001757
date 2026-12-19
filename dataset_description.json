@@ -1,7 +1,7 @@
 {
   "Name": "MEG Kyushu (Motomura et al., 2024)",
   "BIDSVersion": "1.8.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
     "Yuki Motomura",
     "Hiroshige Takeichi",

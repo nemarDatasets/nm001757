@@ -25,3 +25,7 @@ Data are organized in standard BIDS layout with per-subject directories (`sub-*`
 ## Protocol
 
 Single-participant (`sub-01`) MEG nap and awakening protocol with 31 FIF recordings.
+
+## Preprocessing (Derivative)
+
+This dataset is a **derivative** release (`DatasetType: derivative`) containing preprocessed FIF recordings from Figshare v1 (`doi:10.6084/m9.figshare.27116590.v1`).
