@@ -1,3 +1,7 @@
+1.0.5	2026-12-20
+	- Cleaned derivatives/neuralreport/README.md to remove internal worker tag and state exact 31 recordings and 311 channels.
+	- Updated README.md File Layout to list all 4 files under derivatives/neuralreport/ (README.md, dataset_description.json, report.html, summary.json) and clarify task-nrem_meg.json inheritance scope.
+
 1.0.4	2026-12-20
 	- Replaced remaining N/A placeholders in README.md with verified values from task-nrem_meg.json (task nrem, 311 channels: 306 MEG + 3 EEG + 2 EOG, 1000 Hz sampling rate, Elekta Neuromag TRIUX, MaxFilter 2.2 processing).
 	- Added exact BIDS file layout, events note, ethics statement, and derivatives/neuralreport note to README.md; wrote official CC-BY-4.0 LICENSE text; corrected earlier CHANGES entries to accurately reflect prior revisions.

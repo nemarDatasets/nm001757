@@ -30,8 +30,8 @@ No `*_events.tsv` files are included in this release because the upstream Figsha
 
 - `sub-01/ses-day1/meg/`: 9 FIF recordings (`sub-01_ses-day1_task-nrem_run-01_meg.fif` through `run-09_meg.fif`) with companion `*_channels.tsv`, plus `sub-01/ses-day1/sub-01_ses-day1_scans.tsv` and `_scans.json`.
 - `sub-01/ses-day2/meg/`: 22 FIF recordings (`sub-01_ses-day2_task-nrem_run-01_meg.fif` through `run-22_meg.fif`) with companion `*_channels.tsv`, plus `sub-01/ses-day2/sub-01_ses-day2_scans.tsv` and `_scans.json`.
-- Root metadata: `dataset_description.json`, `task-nrem_meg.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README.md`.
-- `derivatives/neuralreport/`: automated quality-control summary (`report.html` and `summary.json`) for the 31 recordings.
+- Root metadata: `dataset_description.json`, `task-nrem_meg.json` (shared BIDS MEG sidecar inherited by all 31 `task-nrem` recordings across `ses-day1` and `ses-day2`), `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README.md`.
+- `derivatives/neuralreport/`: 4-file automated quality-control summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) for the 31 recordings.
 
 ## Ethics
 
