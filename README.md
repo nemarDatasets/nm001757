@@ -2,30 +2,37 @@
 
 ## Overview
 
-This BIDS dataset (`nm001757`) contains N/A recordings converted to BIDS format.
+This BIDS derivative dataset contains 31 MEG FIF recordings from 1 healthy adult participant across 2 sessions, converted from the Figshare v1 release of the DREAM database MEG Kyushu dataset (`doi:10.6084/m9.figshare.27116590.v1`).
+
 - **Authors**: Yuki Motomura, Hiroshige Takeichi, Mochine Ishii, Takashi Tsutsumi, Yuri Kawabata, Naoko Takahashi, Shota Hosogai, Hiroshi Shigeto, Chihiro Hiramatsu
-- **License**: CC-BY-4.0
-- **Source**: https://figshare.com/articles/dataset/MEG_Kyushu/27116590/1
+- **License**: CC-BY-4.0 (see `LICENSE`)
+- **Source**: https://figshare.com/articles/dataset/MEG_Kyushu/27116590/1 (`10.6084/m9.figshare.27116590.v1`)
 
 ## Dataset Summary (Verified from BIDS Files)
 
-- **Participants**: 1 (`sub-*` directories)
-- **Sessions**: 2
-- **Recordings**: 31
-- **Modalities / Data Types**: MEG
-- **File Formats**: FIF (Elekta/Neuromag)
-- **Tasks**: N/A
-- **Channel Counts**: N/A
-- **Sampling Rates**: N/A
-
-## Organization
-
-Data are organized in standard BIDS layout with per-subject directories (`sub-*`), modality subdirectories (`31 MEG FIF recordings in two sessions at 1000 Hz`), `participants.tsv`, `dataset_description.json`, and `CHANGES`.
-
-## Protocol
-
-Single-participant (`sub-01`) MEG nap and awakening protocol with 31 FIF recordings.
+- **Participants**: 1 (`sub-01`)
+- **Sessions**: 2 (`ses-day1` with 9 recordings; `ses-day2` with 22 recordings)
+- **Recordings**: 31 continuous FIF recordings (Elekta Neuromag TRIUX)
+- **Modalities / Data Types**: MEG (with simultaneous EEG and EOG channels)
+- **Tasks**: `nrem` (nap and awakening NREM sleep protocol)
+- **Channel Counts**: 311 channels per recording (306 MEG, 3 EEG, 2 EOG; 10-20 EEG placement)
+- **Sampling Rate**: 1000 Hz (50 Hz power line frequency)
 
 ## Preprocessing (Derivative)
 
-This dataset is a **derivative** release (`DatasetType: derivative`) containing preprocessed FIF recordings from Figshare v1 (`doi:10.6084/m9.figshare.27116590.v1`).
+This dataset is a **derivative** release (`DatasetType: derivative`). As documented in `task-nrem_meg.json`, the upstream FIF recordings from Figshare v1 (`doi:10.6084/m9.figshare.27116590.v1`) were preprocessed with **MaxFilter 2.2** (`SoftwareVersions: "Maxfilter 2.2"`) prior to public release.
+
+## Events
+
+No `*_events.tsv` files are included in this release because the upstream Figshare archive provides continuous NREM sleep FIF segments without separate event-marker tables.
+
+## File Layout and Derivatives
+
+- `sub-01/ses-day1/meg/`: 9 FIF recordings (`sub-01_ses-day1_task-nrem_run-01_meg.fif` through `run-09_meg.fif`) with companion `*_channels.tsv`, plus `sub-01/ses-day1/sub-01_ses-day1_scans.tsv` and `_scans.json`.
+- `sub-01/ses-day2/meg/`: 22 FIF recordings (`sub-01_ses-day2_task-nrem_run-01_meg.fif` through `run-22_meg.fif`) with companion `*_channels.tsv`, plus `sub-01/ses-day2/sub-01_ses-day2_scans.tsv` and `_scans.json`.
+- Root metadata: `dataset_description.json`, `task-nrem_meg.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README.md`.
+- `derivatives/neuralreport/`: automated quality-control summary (`report.html` and `summary.json`) for the 31 recordings.
+
+## Ethics
+
+The study was approved by the Ethics Review Committee of the Faculty of Design, Kyushu University (approval no. 598-1), and written informed consent was obtained from all participants.
