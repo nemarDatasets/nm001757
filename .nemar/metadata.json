@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG Kyushu (Motomura et al., 2024)",
-  "description": "A single-participant magnetoencephalography (MEG) dataset from Kyushu University, comprising 31 preprocessed FIF recordings across two sessions sampled at 1000 Hz. It captures a nap and awakening protocol and is distributed in BIDS format as a derivative of the original figshare deposit.",
-  "methods_description": "MEG recordings in Elekta/Neuromag FIF format were acquired from one participant across two sessions (31 recordings, 1000 Hz) during a nap and awakening protocol. Written informed consent was obtained and the study was approved by the Ethics Review Committee of the Faculty of Design, Kyushu University.",
+  "description": "A BIDS derivative release of the MEG Kyushu dataset from the DREAM database, containing 31 continuous MEG recordings with simultaneous EEG and EOG from one healthy adult across two sessions. Participants followed a nap and awakening NREM sleep protocol. Recordings were acquired on an Elekta Neuromag TRIUX system at 1000 Hz and preprocessed with MaxFilter.",
+  "methods_description": "Continuous MEG recordings (306 MEG channels, 3 EEG, 2 EOG; 10-20 EEG placement) were acquired with an Elekta Neuromag TRIUX at 1000 Hz during a nap/NREM sleep protocol over two sessions. Data were preprocessed with MaxFilter 2.2 before release.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,9 +22,10 @@
       "term": "MEG"
     },
     {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+      "term": "EEG"
+    },
+    {
+      "term": "NREM sleep"
     },
     {
       "term": "Sleep",
@@ -32,10 +33,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "nap"
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "awakening"
+      "term": "nap"
     }
   ],
   "related_identifiers": [
@@ -71,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a5902708eb0f5aeb265844b314f3b63c3a72b636f873e76934a1078bd7e7b5c2"
+  "source_hash": "e0e5203df4eaab7de1068453ad5eca737188d4f5baa82dcd31af25f6f2d0dd83"
 }
