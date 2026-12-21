@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG Kyushu (Motomura et al., 2024)",
-  "description": "A BIDS derivative release of the MEG Kyushu dataset from the DREAM database, containing 31 continuous MEG recordings with simultaneous EEG and EOG from one healthy adult across two sessions. Recordings were made with an Elekta Neuromag TRIUX system during a nap protocol capturing awakening and NREM sleep, and were preprocessed with MaxFilter.",
-  "methods_description": "Continuous recordings were acquired with an Elekta Neuromag TRIUX system at 1000 Hz (306 MEG channels, 3 EEG channels in a 10-20 placement, and 2 EOG channels) during a nap and awakening NREM sleep protocol. Data were preprocessed with MaxFilter 2.2 before release.",
+  "description": "A BIDS derivative release of the MEG Kyushu dataset from the DREAM database, containing 31 continuous MEG recordings with simultaneous EEG and EOG from one healthy adult across two sessions. Recordings were acquired on an Elekta Neuromag TRIUX system during a nap and awakening NREM sleep protocol. The data were preprocessed with MaxFilter 2.2 and converted from the Figshare v1 release.",
+  "methods_description": "Continuous recordings were acquired with an Elekta Neuromag TRIUX system at 1000 Hz (306 MEG, 3 EEG and 2 EOG channels; 10-20 EEG placement) during an NREM nap protocol over two sessions. Data were preprocessed with MaxFilter 2.2.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,10 +33,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "nap"
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "MaxFilter"
+      "term": "nap"
     }
   ],
   "related_identifiers": [
@@ -72,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "407ad7afde1f16d5981a3b005800f92e966ddb8b63439bf88124f012e1f7aa31"
+  "source_hash": "6bdf070f8542976a99fb5914024bab64bb4272607fb684d78566fc0b50c99bae"
 }
