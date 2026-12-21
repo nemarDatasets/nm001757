@@ -1,3 +1,6 @@
+1.0.6	2026-12-21
+	- Removed internal worker tag from derivatives/neuralreport/report.html.
+
 1.0.5	2026-12-20
 	- Cleaned derivatives/neuralreport/README.md to remove internal worker tag and state exact 31 recordings and 311 channels.
 	- Updated README.md File Layout to list all 4 files under derivatives/neuralreport/ (README.md, dataset_description.json, report.html, summary.json) and clarify task-nrem_meg.json inheritance scope.
