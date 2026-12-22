@@ -1,12 +1,14 @@
-# Neural Report for MEG Kyushu (Motomura et al., 2024)
+# NeuralReport Quality Control & Feasibility Report
 
-Automated quality-control summary for the MEG Kyushu BIDS derivative dataset (`doi:10.6084/m9.figshare.27116590.v1`).
+Automated signal quality and feasibility summary for `MEG Kyushu (Motomura et al., 2024)`.
 
-## Contents
-- `README.md`
-- `dataset_description.json`
-- `report.html`
-- `summary.json`
-
-## Summary
-1 participant (`sub-01`), 2 sessions (`ses-day1`, `ses-day2`), 31 continuous MEG FIF recordings, 311 channels per recording (306 MEG: 204 planar gradiometers + 102 magnetometers, 3 EEG, 2 EOG) at 1000 Hz.
+- **QC Status**: PASSED
+- **Modality**: MEG
+- **Tier**: light
+- **NeuralReport Mode**: route_study+validate_study
+- **Subjects Analyzed**: 1
+- **Recordings Loaded**: 31 / 31
+- **Total Recording Duration**: 0.4903 hours
+- **Sampling Frequencies (Hz)**: 1000.0
+- **Channel Counts**: {'min': 311, 'max': 311, 'median': 311.0, 'unique': [311]}
+- **Bad Channel Fraction**: 0.0000

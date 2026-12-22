@@ -1,3 +1,6 @@
+1.0.7	2026-12-22
+	- Regenerated regular-Git derivatives/neuralreport/ signal quality summary across all 31 MEG FIF recordings (replacing prior placeholder stub).
+
 1.0.6	2026-12-21
 	- Removed internal worker tag from derivatives/neuralreport/report.html.
 
