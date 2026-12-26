@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG Kyushu (Motomura et al., 2024)",
-  "description": "A BIDS derivative of the MEG Kyushu dataset from the DREAM database, containing 31 continuous MEG recordings with simultaneous EEG and EOG from one healthy adult across two sessions. Recordings were made on an Elekta Neuromag TRIUX system during a nap and awakening NREM sleep protocol. The data were preprocessed with MaxFilter before release.",
-  "methods_description": "Continuous recordings were acquired with an Elekta Neuromag TRIUX system at 1000 Hz (306 MEG channels, 3 EEG channels in a 10-20 placement, 2 EOG channels) during an NREM sleep protocol. Data were preprocessed with MaxFilter 2.2.",
+  "description": "A BIDS derivative release of the MEG Kyushu dataset from the DREAM database, containing 31 continuous MEG recordings with simultaneous EEG and EOG from one healthy adult across two sessions. Recordings were made with an Elekta Neuromag TRIUX system during a nap and awakening NREM sleep protocol. The source authors applied MaxFilter before public release, and the FIF files were converted from the Figshare v1 EDF files.",
+  "methods_description": "MEG was recorded with an Elekta Neuromag TRIUX system at 1000 Hz (306 MEG, 3 EEG and 2 EOG channels; 10-20 EEG placement) during an NREM nap and awakening protocol. The source authors applied MaxFilter 2.2 to the raw data. The Figshare EDF files were converted to FIF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,20 +25,20 @@
       "term": "EEG"
     },
     {
+      "term": "NREM sleep"
+    },
+    {
+      "term": "dreaming"
+    },
+    {
       "term": "Sleep",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "NREM sleep"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "DREAM database"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "60ea6c6823865bc5b780081452337c721a4aa4f39f418ad1e08b9aca44424b1a"
+  "source_hash": "342592036c2f5739829dea0ae2a73b795e423d27934de19e4de576d124ef841a"
 }
