@@ -20,11 +20,18 @@ This BIDS derivative dataset contains 31 MEG FIF recordings from 1 healthy adult
 
 ## Preprocessing (Derivative)
 
-This dataset is a **derivative** release (`DatasetType: derivative`). As documented in `task-nrem_meg.json`, the upstream FIF recordings from Figshare v1 (`doi:10.6084/m9.figshare.27116590.v1`) were preprocessed with **MaxFilter 2.2** (`SoftwareVersions: "Maxfilter 2.2"`) prior to public release.
+This dataset is a **derivative** release (`DatasetType: derivative`). As documented in `task-nrem_meg.json`, the source authors applied **MaxFilter 2.2** (`SoftwareVersions: "Maxfilter 2.2"`) to the raw MEG data before public release. Figshare v1 (`doi:10.6084/m9.figshare.27116590.v1`) provides the recordings as 31 EDF files; the FIF files in this dataset were converted from them.
+
+## Source Files Not Included
+
+- `Records.csv`: one row per recording, with the last sleep stage, the dream experience code and other record information.
+- `Data/ChannelLocation/`: 31 CSV tables, one per recording, with the MEG channel locations.
+
+Both remain available in the Figshare v1 archive.
 
 ## Events
 
-No `*_events.tsv` files are included in this release because the upstream Figshare archive provides continuous NREM sleep FIF segments without separate event-marker tables.
+No `*_events.tsv` files are included in this release because the upstream Figshare archive provides continuous NREM sleep EDF recordings without separate event-marker tables.
 
 ## File Layout and Derivatives
 
