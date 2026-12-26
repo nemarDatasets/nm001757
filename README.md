@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001757-blue)](https://doi.org/10.82901/nemar.nm001757)
+
 # MEG Kyushu (Motomura et al., 2024)
 
 ## Overview
